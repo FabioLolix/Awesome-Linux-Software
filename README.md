@@ -263,6 +263,8 @@ _For a more comprehensive/advanced/better categorized/... list of Linux audio so
 - [![Open-Source Software][oss icon]](https://gitlab.gnome.org/GNOME/sound-juicer) [SoundJuicer](https://wiki.gnome.org/Apps/SoundJuicer/Documentation#Installing) - CD Ripping tool for GNOME.
 - [![Open-Source Software][oss icon]](https://github.com/Soundux/Soundux) [Soundux](https://soundux.rocks/) - A cross-platform soundboard.
 - [![Open-Source Software][oss icon]](https://github.com/spicetify/spicetify-cli) [Spicetify](https://spicetify.app/) - Command-line tool to customize the official Spotify client. Supports Windows, MacOS and Linux.
+- [![Open-Source Software][oss icon]](https://github.com/Krzysztofci/bing-glava-suite) [bing-glava-suite](https://github.com/Krzysztofci/bing-glava-suite) - GUI for GLava audio visualizer — automates configuration and provides easy control over appearance and behavior parameters.
+.
 
 ### Chat Clients
 
